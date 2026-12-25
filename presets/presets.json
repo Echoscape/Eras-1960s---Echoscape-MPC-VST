@@ -1,0 +1,932 @@
+{
+ "presets": [
+  {
+   "folder": "Guitar",
+   "name": "Mersey Jangle",
+   "values": {
+    "volume": -4.9,
+    "amp_gain": 38.0,
+    "bass": -1.0,
+    "treble": 2.5,
+    "rev_model": 1,
+    "decay": 35.0,
+    "rev_mix": 18.0,
+    "machine": 1,
+    "m_drive": 25.0
+   },
+   "number": 0
+  },
+  {
+   "folder": "Guitar",
+   "name": "Desk Overload",
+   "values": {
+    "volume": -7.5,
+    "amp_on": false,
+    "rev_on": false,
+    "preamp": 2,
+    "in_gain": 18.0,
+    "warmth": 95.0,
+    "cab_model": 6,
+    "machine": 1,
+    "m_drive": 45.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Woodstock Fuzz",
+   "values": {
+    "volume": -5.8,
+    "dist_on": true,
+    "mod_on": true,
+    "dist_model": 1,
+    "drive": 85.0,
+    "dist_tone": 20.0,
+    "mod_model": 2,
+    "rate": 1.2,
+    "depth": 60.0,
+    "mod_mix": 60.0,
+    "amp_model": 1,
+    "amp_gain": 62.0,
+    "cab_model": 1,
+    "rev_model": 3,
+    "rev_mix": 15.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Octave Solo",
+   "values": {
+    "volume": -5.1,
+    "dist_on": true,
+    "delay_on": true,
+    "dist_model": 3,
+    "drive": 75.0,
+    "dly_model": 1,
+    "dly_time": 320.0,
+    "feedback": 25.0,
+    "dly_mix": 20.0,
+    "amp_model": 1,
+    "amp_gain": 55.0,
+    "cab_model": 1
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Surf Spring",
+   "values": {
+    "volume": -2.5,
+    "mod_on": true,
+    "rate": 6.0,
+    "depth": 35.0,
+    "mod_mix": 100.0,
+    "amp_model": 2,
+    "amp_gain": 30.0,
+    "treble": 3.0,
+    "cab_model": 2,
+    "rev_model": 2,
+    "decay": 70.0,
+    "rev_mix": 45.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Garage Fuzz",
+   "values": {
+    "volume": -5.2,
+    "dist_on": true,
+    "dist_model": 2,
+    "drive": 70.0,
+    "character": 20.0,
+    "amp_model": 4,
+    "amp_gain": 50.0,
+    "cab_model": 1,
+    "rev_model": 3,
+    "rev_mix": 12.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Jangle Twelve Room",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "amp_model": 0,
+    "amp_gain": 30,
+    "treble": 3,
+    "cab_model": 0,
+    "mod_model": 4,
+    "rate": 5.5,
+    "depth": 15,
+    "mod_mix": 30,
+    "rev_model": 0,
+    "rev_mix": 18,
+    "machine": 2,
+    "m_drive": 25,
+    "volume": -2.8
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Surf Spring Drip",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "amp_model": 2,
+    "amp_gain": 30,
+    "treble": 4,
+    "bass": -2,
+    "cab_model": 2,
+    "rev_model": 2,
+    "decay": 60,
+    "rev_mix": 45,
+    "machine": 2,
+    "volume": -4.2
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Psych Fuzz Swirl",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": true,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 1,
+    "drive": 80,
+    "amp_model": 1,
+    "amp_gain": 55,
+    "cab_model": 1,
+    "mod_model": 2,
+    "rate": 0.6,
+    "depth": 70,
+    "mod_mix": 50,
+    "dly_model": 1,
+    "dly_div": "1/8D",
+    "feedback": 40,
+    "dly_mix": 25,
+    "rev_model": 7,
+    "rev_mix": 25,
+    "volume": -8.1
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Octave Fuzz Wail",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 3,
+    "drive": 75,
+    "amp_model": 1,
+    "amp_gain": 60,
+    "cab_model": 1,
+    "rev_model": 4,
+    "rev_mix": 15,
+    "volume": -2.9
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Motown Rhythm DI",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "preamp": 5,
+    "in_gain": 3,
+    "dyn_model": 1,
+    "threshold": -26,
+    "ratio": 4,
+    "rev_model": 0,
+    "rev_mix": 12,
+    "machine": 1,
+    "m_drive": 30,
+    "volume": -2.1
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Tremolo Ballad",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "amp_model": 2,
+    "amp_gain": 25,
+    "cab_model": 2,
+    "mod_model": 0,
+    "rate": 4.5,
+    "depth": 55,
+    "mod_mix": 100,
+    "rev_model": 2,
+    "rev_mix": 30,
+    "volume": 0.8
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Rotary Cream Lead",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 5,
+    "drive": 55,
+    "amp_model": 4,
+    "amp_gain": 60,
+    "cab_model": 1,
+    "mod_model": 1,
+    "rate": 1.2,
+    "depth": 45,
+    "mod_mix": 45,
+    "rev_model": 1,
+    "rev_mix": 15,
+    "volume": -2.5
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Brassy Garage Fuzz",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 2,
+    "drive": 70,
+    "dist_tone": 20,
+    "amp_model": 0,
+    "amp_gain": 45,
+    "cab_model": 0,
+    "rev_model": 3,
+    "rev_mix": 12,
+    "machine": 1,
+    "m_drive": 35,
+    "volume": -7.1
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Violin Thump",
+   "values": {
+    "volume": 2.4,
+    "rev_on": false,
+    "preamp": 6,
+    "warmth": 40.0,
+    "amp_model": 7,
+    "amp_gain": 30.0,
+    "bass": 3.0,
+    "treble": -4.0,
+    "cab_model": 5,
+    "mic_type": "Ribbon",
+    "machine": 1,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Motor City Flats",
+   "values": {
+    "volume": -1.6,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "preamp": 5,
+    "warmth": 35.0,
+    "dyn_model": 1,
+    "threshold": -22.0,
+    "machine": 3,
+    "m_low": 2.0,
+    "m_highcut": 7000.0
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Pick & Plate",
+   "values": {
+    "volume": -2.7,
+    "preamp": 1,
+    "amp_model": 3,
+    "amp_gain": 35.0,
+    "middle": 2.0,
+    "cab_model": 3,
+    "rev_model": 1,
+    "rev_mix": 10.0,
+    "machine": 2
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Fuzz Bass",
+   "values": {
+    "volume": -1.2,
+    "dist_on": true,
+    "rev_on": false,
+    "dist_model": 2,
+    "drive": 65.0,
+    "dist_mix": 70.0,
+    "amp_model": 7,
+    "cab_model": 5
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Tape DI",
+   "values": {
+    "volume": 0.5,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "preamp": 3,
+    "warmth": 55.0,
+    "machine": 1,
+    "m_drive": 40.0
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Jamerson Flats",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "preamp": 6,
+    "amp_model": 7,
+    "amp_gain": 35,
+    "treble": -5,
+    "cab_model": 5,
+    "dyn_model": 1,
+    "threshold": -22,
+    "machine": 1,
+    "m_highcut": 7000,
+    "volume": -0.3
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Fuzz Bass Garage",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": false,
+    "master_on": true,
+    "dist_model": 1,
+    "drive": 55,
+    "dist_mix": 55,
+    "amp_model": 3,
+    "cab_model": 5,
+    "machine": 1,
+    "volume": -4.0
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Tea Towel Kit",
+   "values": {
+    "volume": -3.0,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 1,
+    "warmth": 45.0,
+    "dyn_model": 2,
+    "threshold": -24.0,
+    "ratio": 6.0,
+    "attack": 20.0,
+    "release": 250.0,
+    "rev_model": 3,
+    "rev_mix": 10.0,
+    "machine": 1,
+    "m_drive": 45.0,
+    "m_highcut": 9000.0
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Wall of Sound",
+   "values": {
+    "volume": -5.3,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "dyn_model": 5,
+    "decay": 60.0,
+    "rev_mix": 45.0,
+    "machine": 4
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Detroit Snare",
+   "values": {
+    "volume": -4.2,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 5,
+    "dyn_model": 1,
+    "threshold": -18.0,
+    "rev_model": 1,
+    "decay": 40.0,
+    "rev_mix": 30.0,
+    "machine": 3
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Mono Room",
+   "values": {
+    "volume": -2.0,
+    "amp_on": false,
+    "cab_on": false,
+    "mic": 4,
+    "rev_model": 5,
+    "rev_mix": 22.0,
+    "machine": 4,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Tape Squash",
+   "values": {
+    "volume": -2.0,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 3,
+    "threshold": -30.0,
+    "attack": 1.0,
+    "release": 80.0,
+    "machine": 7,
+    "m_drive": 60.0
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Mono Overhead Kit",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "mic": 7,
+    "rev_model": 0,
+    "rev_mix": 20,
+    "machine": 4,
+    "m_drive": 30,
+    "volume": 5.2
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Tape Chamber Kit",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "mic": 4,
+    "dyn_model": 2,
+    "threshold": -24,
+    "rev_model": 0,
+    "rev_mix": 28,
+    "machine": 1,
+    "m_drive": 40,
+    "volume": -4.2
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Double Track",
+   "values": {
+    "volume": -2.4,
+    "pitch_on": true,
+    "delay_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 4,
+    "pitch_mode": "Doubler",
+    "fine": 14.0,
+    "pitch_mix": 60.0,
+    "dly_time": 90.0,
+    "feedback": 10.0,
+    "dly_mix": 15.0,
+    "dyn_model": 1,
+    "rev_model": 1,
+    "rev_mix": 15.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Rotary Vocal",
+   "values": {
+    "volume": -0.8,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "mod_model": 1,
+    "rate": 5.5,
+    "depth": 70.0,
+    "mod_mix": 85.0,
+    "rev_mix": 20.0,
+    "machine": 1
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Chamber Lead",
+   "values": {
+    "volume": -5.9,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 4,
+    "dyn_model": 1,
+    "threshold": -22.0,
+    "decay": 50.0,
+    "rev_mix": 28.0,
+    "machine": 3
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Soul Plate",
+   "values": {
+    "volume": -6.5,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 5,
+    "dyn_model": 3,
+    "threshold": -18.0,
+    "rev_model": 1,
+    "machine": 2
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Tape Slap",
+   "values": {
+    "volume": -2.4,
+    "delay_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "dly_time": 110.0,
+    "feedback": 15.0,
+    "machine": 1,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Girl Group Chamber",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": true,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "preamp": 4,
+    "dyn_model": 1,
+    "threshold": -22,
+    "dly_model": 0,
+    "dly_time": 110,
+    "feedback": 10,
+    "dly_mix": 15,
+    "rev_model": 0,
+    "rev_mix": 30,
+    "machine": 2,
+    "volume": -5.9
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Psych Flanged Voice",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": true,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "preamp": 4,
+    "mod_model": 3,
+    "rate": 0.3,
+    "depth": 60,
+    "mod_mix": 50,
+    "dly_model": 1,
+    "dly_div": "1/4",
+    "feedback": 30,
+    "dly_mix": 20,
+    "rev_model": 6,
+    "rev_mix": 25,
+    "volume": 1.5
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "4-Track Glue",
+   "values": {
+    "volume": -2.1,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 2,
+    "dyn_pos": "Post",
+    "threshold": -14.0,
+    "ratio": 2.0,
+    "machine": 1,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Valve Console",
+   "values": {
+    "volume": -1.2,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 3,
+    "m_drive": 35.0,
+    "m_low": 1.0,
+    "m_high": 1.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Mono Radio",
+   "values": {
+    "volume": 5.6,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 5,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Psych Swirl",
+   "values": {
+    "in_on": false,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "mod_model": 3,
+    "rate": 0.15,
+    "depth": 70.0,
+    "tweak": 55.0,
+    "rev_model": 7,
+    "rev_mix": 20.0,
+    "machine": 1,
+    "volume": -0.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Chamber Send",
+   "values": {
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_mix": 18.0,
+    "machine": 2,
+    "volume": 0.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Valve Console Glue",
+   "values": {
+    "in_on": false,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "dyn_model": 2,
+    "dyn_pos": "Post",
+    "threshold": -16,
+    "ratio": 2,
+    "machine": 3,
+    "m_drive": 35,
+    "volume": -2.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "1966 Tape Master",
+   "values": {
+    "volume": 0.4,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 2,
+    "dyn_pos": "Post",
+    "threshold": -12.0,
+    "ratio": 2.0,
+    "attack": 30.0,
+    "release": 300.0,
+    "machine": 2,
+    "m_drive": 30.0,
+    "m_lowcut": 30.0,
+    "m_highcut": 16000.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Mono Vinyl",
+   "values": {
+    "volume": 4.7,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "spread": 0.0,
+    "machine": 4,
+    "m_drive": 25.0,
+    "m_lowcut": 40.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Valve Leveler",
+   "values": {
+    "volume": -0.6,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 2,
+    "dyn_pos": "Post",
+    "threshold": -10.0,
+    "ratio": 3.0,
+    "machine": 3
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "AM Radio",
+   "values": {
+    "volume": 3.5,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 6,
+    "dyn_pos": "Post",
+    "threshold": -8.0,
+    "machine": 5,
+    "m_drive": 40.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Clean Glue",
+   "values": {
+    "volume": 0.7,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 1,
+    "dyn_pos": "Post",
+    "threshold": -10.0,
+    "ratio": 2.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Mono 45 Cut",
+   "values": {
+    "in_on": false,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "dyn_model": 6,
+    "dyn_pos": "Post",
+    "threshold": -10,
+    "machine": 4,
+    "m_drive": 25,
+    "m_lowcut": 40,
+    "volume": 1.1
+   }
+  }
+ ]
+}

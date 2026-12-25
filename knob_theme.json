@@ -1,0 +1,17 @@
+{
+ "knobs": {
+  "cream": {
+   "type": "metal",
+   "cap": "cream",
+   "skirt": false
+  }
+ },
+ "pages": {
+  "*": {
+   "knob": "cream"
+  }
+ },
+ "stomp": "ffb347",
+ "rocker": "ffb347",
+ "frames": 64
+}
